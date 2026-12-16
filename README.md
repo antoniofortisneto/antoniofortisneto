@@ -1,45 +1,32 @@
-### ⚡Hi! I am Antonio Fortis Neto a Web Developer Student.
-<div align="rigth">
- ⚡I started my programming journey in June 2021!
- 
- <div align="rigth"> 🥋I grew up practicing Brazilian Jiu Jitsu and Judo, being 22 years of practice and dedication! 
+# Hi, I'm Antonio Fortis Neto
 
- <div align="rigth">🌍 I’m currently living in Germany  
-  <div align="rigth"> 😎 My hobbies are Games🎮 , RPG🐉 and quality time with my wife 👰‍♀️.
-   
+**QA & Test Automation** · Python · pytest · Playwright · CI/CD
+Based in Erfurt, Germany · Portuguese (native) · English (working proficiency) · German (B1, moving to B2)
 
-   <div align="rigth">
+I build and test small production-style systems in Python, and I care about the parts that make software trustworthy: test design, static checks, CI, and honest reporting of what was and wasn't tested.
+Currently preparing for the **ISTQB Certified Tester Foundation Level (CTFL v4.0)**.
 
-  <a href="https://github.com/antoniofortisneto">
-  <img height="144em" src="https://github-readme-stats.vercel.app/api?username=antoniofortisneto&theme=blue-green"/>
-</div> 
-<h2> Technologies I use in my daily life: <h2>
-  </div> 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-   <img align="center" alt="Rafa-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="left" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="left" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
- 
-  
-</div>
-  
-  ##
- 
-<div> 
-  
-  <a href = "mailto:antoniofortis@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/antonio-fortis-/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![Snake animation](https://github.com/antoniofortisneto/antoniofortisneto/blob/output/github-contribution-grid-snake.svg)
- 
-</div>
+## What I work with
 
-  
-  
-  
-  
-  
-  
-  
-  
+- **Testing:** pytest, pytest-cov, Playwright, Streamlit AppTest, test design techniques (equivalence partitioning, boundary values, decision tables, state transitions, error guessing)
+- **Quality gates:** mypy (strict), ruff, GitHub Actions CI
+- **Backend & tooling:** Python 3.12, SQLite, httpx, Pydantic, Docker, Linux, Git
+- **Also:** local LLMs (Ollama), Godot 4 (side project)
+
+## Selected projects
+
+| Project | What it shows |
+|---|---|
+| **Deals Bot** *(private)* | Telegram posting pipeline with queue, scheduling and dashboard. 136 automated tests, 87% statement coverage, mypy strict + ruff clean, CI on every push. Test Summary Report written in ISTQB format. |
+| **JobHunter Bot** *(private)* | Job-search automation: SQLite with versioned migrations, LLM-based scoring, Docker, CI. 134 tests, mypy strict. |
+| **Trading agent study** *(private)* | Backtest vs. paper-trading comparison that exposed overfitting (profit factor 2.34 → 0.58), plus a falsification study showing no tradeable edge. A lesson in validating results instead of trusting them. |
+
+Private repositories can be shown on request.
+
+## Background
+
+Trybe full-stack bootcamp (2021–2022) and 42 Barcelona (Piscine, libft, ft_printf). Older front-end coursework is still public below.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/antonio-fortis-/) · antoniofortis@gmail.com
